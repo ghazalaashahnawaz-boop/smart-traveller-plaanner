@@ -1,1 +1,1 @@
-# smart-traveller-plaanner-roject
+# smart-traveller-plaanner-project
